@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Assignment1</string>
+    <string name="about_the_developer">About the Developer</string>
+    <string name="Name">Name: Denrick Shawn Viera</string>
+    <string name="Id">Student ID: 101426295</string>
+    <string name="about">About</string>
+    <string name="CalculatePay">Calculate Pay</string>
+    <string name="TaxRate">Enter tax rate (e.g., 0.15)</string>
+    <string name="HourlyRate">Enter hourly rate</string>
+    <string name="PayCalculator">Pay Calculator</string>
+    <string name="HoursWorked">Enter hours worked</string>
+    <string name="enter_hours_worked">Enter hours worked</string>
+    <string name="enter_tax_rate_e_g_0_15">Enter tax rate (e.g., 0.15)</string>
+    <string name="enter_hourly_rate">Enter hourly rate</string>
+    <string name="pay_calculator">Pay Calculator</string>
+    <string name="AboutMe">About</string>
+    <string name="calculate_pay">Calculate Pay</string>
+</resources>
